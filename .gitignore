@@ -1,0 +1,21 @@
+# Dépendances
+node_modules/
+
+# Build Next.js
+.next/
+out/
+build/
+
+# Variables d'environnement : ne jamais publier vos secrets !
+.env
+.env*.local
+.env.production
+!.env.example
+
+# Divers
+*.log
+npm-debug.log*
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+.vercel
